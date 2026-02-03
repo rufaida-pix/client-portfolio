@@ -1,0 +1,110 @@
+.aboutt {
+  padding-top: 60px;
+}
+
+.head {
+  color: #001f54;
+  padding-left: 50px;
+}
+
+.hrz {
+  width: 17%;
+  height: 3px;
+  background-color: #010a1b;
+  margin-left: 50px;
+  border: none;
+}
+
+.hrzz {
+  width: 27%;
+  height: 3px;
+  background-color: #001f54;
+  margin-left: 50px;
+  border: none;
+}
+
+/* TEXT */
+.para,
+.paraa {
+  max-width: 520px;
+  font-size: 18px;
+  line-height: 1.7;
+  color: #333;
+}
+
+/* IMAGE */
+.about-img {
+  max-height: 420px;
+  border-radius: 12px;
+}
+
+/* ANIMATIONS */
+.fade-up {
+  animation: fadeUp 1.2s ease forwards;
+}
+
+.fade-right {
+  animation: fadeRight 1.2s ease forwards;
+}
+
+.fade-left {
+  animation: fadeLeft 1.2s ease forwards;
+}
+
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(40px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeRight {
+  from {
+    opacity: 0;
+    transform: translateX(40px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes fadeLeft {
+  from {
+    opacity: 0;
+    transform: translateX(-40px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@media (max-width: 768px) {
+
+  .head {
+    padding-left: 0;
+    text-align: center;
+    font-size: 28px;
+  }
+
+  .hrz,
+  .hrzz {
+    width: 40%;
+    margin: 10px auto;
+  }
+
+  .para,
+  .paraa {
+    font-size: 16px;
+    padding: 0 15px;
+    text-align: center;
+  }
+
+ 
+
+}

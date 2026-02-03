@@ -1,0 +1,90 @@
+.custom-navbar {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 1000;
+  background: transparent !important;
+  padding: 20px 80px;
+}
+
+.custom-navbar .nav-link {
+  color: white !important;
+  font-weight: 500;
+}
+
+.custom-navbar .navbar-nav {
+  gap: 32px;
+}
+
+.navbar-brand {
+  color: #96552f !important;
+  font-weight: 600;
+  font-size: 32px;
+}
+
+/* .custom-navbar .nav-link:hover {
+  color: #22D3EE !important;
+} */
+
+/* ABOUT / OTHER PAGES */
+.navbar-about {
+  position: relative;
+  width: 100%;
+  background: transparent !important;
+  padding: 20px 80px;
+}
+
+.navbar-about .nav-link {
+  color: #000000 !important;
+}
+
+.navbar-about .navbar-nav {
+  gap: 32px;
+}
+
+/* .navbar-about .nav-link:hover {
+  color: #10B981 !important;
+} */
+.navbar-toggler {
+  border: none;
+}
+
+.navbar-toggler:focus {
+  box-shadow: none;
+}
+
+.custom-navbar .navbar-toggler-icon {
+  filter: invert(1);
+}
+
+@media (max-width: 991px) {
+  .custom-navbar .navbar-collapse {
+    background: rgba(0, 0, 0, 0.85);
+    padding: 20px;
+    border-radius: 10px;
+  }
+
+  .navbar-about .navbar-collapse {
+    background: #ffffff;
+    padding: 20px;
+    border-radius: 10px;
+  }
+
+  .navbar-nav {
+    gap: 15px !important;
+    text-align: center;
+  }
+}
+
+.custom-navbar .navbar-nav .nav-link:hover {
+  /* color: #10B981 !important; */
+  /* color: #03394e !important; */
+  color: #085a7a !important;
+}
+
+.navbar-about .navbar-nav .nav-link:hover {
+  /* color: #03394e !important; */
+  color: #085a7a !important;
+}
+

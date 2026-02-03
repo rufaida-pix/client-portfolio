@@ -1,0 +1,134 @@
+.skills-section {
+  padding: 80px 100px;
+  background: #ffffff;
+}
+
+.skills-title {
+  font-size: 36px;
+  font-weight: 600;
+  color: #001f54;
+  /* margin-bottom: 50px; */
+}
+
+/* GRID */
+.skills-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+}
+
+/* CARD */
+.skill-card {
+  background: linear-gradient(135deg, #052f57fa , #04395c);
+  padding: 35px 30px;
+  border-radius: 20px;
+  color: #ffffff;
+  transition: all 0.3s ease;
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.15);
+  text-align: left;
+}
+
+.skill-card:hover {
+  transform: translateY(-10px);
+  background: linear-gradient(135deg, #03273f, #041e30) ;
+}
+
+/* ICON */
+.skill-icon {
+  font-size: 42px;
+  color: #0ec0c0;
+  margin-bottom: 18px;
+}
+
+/* TEXT */
+.skill-card h3 {
+  font-size: 20px;
+  margin-bottom: 12px;
+}
+
+.skill-card p {
+  font-size: 15px;
+  line-height: 1.6;
+  opacity: 0.9;
+}
+/* @media (max-width: 992px) {
+  .skills-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .hrr{
+     width: 60%;
+    margin: 10px auto;
+  }
+}
+
+@media (max-width: 600px) {
+  .skills-section {
+    padding: 50px 20px;
+  }
+
+  .skills-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .skills-title {
+    text-align: center;
+  }
+  .hrr{
+     width: 60%;
+    margin: 10px auto;
+  }
+}
+
+.hrr{
+    width: 15%;              
+  border: none;
+  height: 3px;             
+  background-color: #001f54;
+  margin: 20px 0;
+  margin-left: 2px;
+} */
+
+
+
+
+
+.hrr {
+  width: 18%;
+  border: none;
+  height: 3px;
+  background-color: #001f54;
+  margin: 20px 0;
+  margin-left: 2px;
+}
+
+/* TABLET */
+@media (max-width: 992px) {
+  .skills-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .hrr {
+    width: 30%;
+    margin: 10px ;
+  }
+}
+
+/* MOBILE */
+@media (max-width: 600px) {
+  .skills-section {
+    padding: 50px 20px;
+  }
+
+  .skills-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .skills-title {
+    text-align: center;
+  }
+
+  .hrr {
+    width: 50%;
+    margin: 10px auto;
+  }
+}
